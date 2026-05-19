@@ -90,22 +90,6 @@ $$\text{Original} = \frac{\text{Watermarked} - \alpha \times \text{LogoValue}}{1
     ├── popup.html         # 精美 Dark Mode 控制面板
     └── popup.js           # 面板互動控制器
 ```
-
----
-
-## 📝 開發與測試 (Development & Testing)
-
-本專案附帶了完整的測試套件，可用於驗證演算法與數據模組的正確性：
-
-```bash
-# 執行所有單元測試
-node content/download-intent.test.js
-node content/remote-config.test.js
-node content/download-url.test.js
-node background/product-metrics.test.js
-node content/algorithm.test.js
-```
-
 ---
 
 ## 📄 開源授權 (License)
