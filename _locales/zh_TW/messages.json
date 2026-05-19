@@ -1,0 +1,232 @@
+{
+   "activateKey": {
+      "message": "啟用"
+   },
+   "bulkDownload": {
+      "message": "下載全部圖片"
+   },
+   "bulkDownloading": {
+      "message": "下載中…"
+   },
+   "bulkHint": {
+      "message": "下載此對話中所有 Gemini 圖片"
+   },
+   "c2paRemoved": {
+      "message": "匯出時已清除中繼資料"
+   },
+   "enterKey": {
+      "message": "輸入授權密鑰"
+   },
+   "extDescription": {
+      "message": "下載時自動移除 Gemini 浮水印，轉換為 WebP/JPEG，自動重新命名檔案。像素級精度，100% 本地處理。"
+   },
+   "extName": {
+      "message": "Gemini 浮水印移除 - Banana Clean"
+   },
+   "formatHint": {
+      "message": "預估大小：$1"
+   },
+   "formatLabel": {
+      "message": "下載格式"
+   },
+   "invalidKey": {
+      "message": "密鑰無效，請檢查後重試。"
+   },
+   "keyActivated": {
+      "message": "密鑰已啟用！"
+   },
+   "manageSubscription": {
+      "message": "管理訂閱"
+   },
+   "manageSubscriptionError": {
+      "message": "發生錯誤，請再試一次。"
+   },
+   "planMonthly": {
+      "message": "$$2.99/月"
+   },
+   "planYearly": {
+      "message": "$$24.99/年 — 省 30%"
+   },
+   "popupDownloadDetail": {
+      "message": "$COUNT$ 次下載",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "popupProButton": {
+      "message": "我想要 PRO"
+   },
+   "popupProButtonDone": {
+      "message": "已記錄"
+   },
+   "popupProSoonCopy": {
+      "message": "檔案歷史、可讀檔名、格式選擇和批次下載。"
+   },
+   "popupProSoonTitle": {
+      "message": "PRO 即將推出"
+   },
+   "popupProStatus": {
+      "message": "此瀏覽器已傳送過信號。"
+   },
+   "popupStatusActive": {
+      "message": "已啟用"
+   },
+   "popupStatusInactive": {
+      "message": "已停用"
+   },
+   "popupToday": {
+      "message": "今日"
+   },
+   "popupTotalCleaned": {
+      "message": "總計清除"
+   },
+   "presetActiveCropping": {
+      "message": "裁剪為 $1 - $2"
+   },
+   "presetCustom": {
+      "message": "自訂大小"
+   },
+   "presetCustomH": {
+      "message": "高度"
+   },
+   "presetCustomW": {
+      "message": "寬度"
+   },
+   "presetFeedPortrait": {
+      "message": "動態消息直式 4:5 (Instagram)"
+   },
+   "presetHint": {
+      "message": "PRO 功能。預設關閉裁剪。"
+   },
+   "presetLinkPreview": {
+      "message": "連結預覽 (Facebook Ads)"
+   },
+   "presetOriginal": {
+      "message": "原圖 (不裁剪)"
+   },
+   "presetPinterest": {
+      "message": "Pinterest Pin 2:3"
+   },
+   "presetSectionLabel": {
+      "message": "裁剪預設"
+   },
+   "presetSquare": {
+      "message": "正方形 1:1 (Instagram/FB)"
+   },
+   "presetThumbnail": {
+      "message": "縮圖 16:9 (YouTube)"
+   },
+   "presetVertical": {
+      "message": "直式 9:16 (Stories/Reels)"
+   },
+   "proActive": {
+      "message": "PRO — 無限使用"
+   },
+   "renewSubscription": {
+      "message": "續訂 →"
+   },
+   "renewsOn": {
+      "message": "$1 續訂",
+      "placeholders": {
+         "date": {
+            "content": "$1"
+         }
+      }
+   },
+   "reportIssue": {
+      "message": "回報問題"
+   },
+   "reportThanks": {
+      "message": "謝謝！我們正在處理"
+   },
+   "reviewToastBody": {
+      "message": "您已清除 $COUNT$ 張圖片！留個評價幫助更多人發現這個工具。",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "reviewToastLater": {
+      "message": "稍後再說"
+   },
+   "reviewToastRate": {
+      "message": "前往 Chrome 商店評價"
+   },
+   "reviewToastTitle": {
+      "message": "喜歡 Banana Clean 嗎？"
+   },
+   "subscriptionExpired": {
+      "message": "訂閱已過期"
+   },
+   "subscriptionExpiredBody": {
+      "message": "您的訂閱已過期。續訂以繼續清除浮水印。"
+   },
+   "supportChat": {
+      "message": "支援"
+   },
+   "toastTrialBody": {
+      "message": "無限清潔下載、批量匯出、格式轉換 — 每月僅 $$2.99。"
+   },
+   "trialEnded": {
+      "message": "免費試用已結束"
+   },
+   "trialRemaining": {
+      "message": "剩餘 $COUNT$ / 15 次免費清除",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "unlockPaypal": {
+      "message": "訂閱 PRO — $$2.99/月 →"
+   },
+   "unlockPro": {
+      "message": "解鎖無限使用 — $$4.99"
+   },
+   "unlockStars": {
+      "message": "透過 Telegram 付款 — 250 Stars"
+   },
+   "unlockSubscription": {
+      "message": "訂閱 PRO — $$2.99/月 →"
+   },
+   "unlockSubscriptionYearly": {
+      "message": "訂閱 PRO — $$24.99/年 →"
+   },
+   "waitlistAlready": {
+      "message": "You're already on the list."
+   },
+   "waitlistClose": {
+      "message": "Cancel"
+   },
+   "waitlistCopy": {
+      "message": "Leave your email or Telegram username and we'll notify you when RU payments are live."
+   },
+   "waitlistEmailLabel": {
+      "message": "Email"
+   },
+   "waitlistError": {
+      "message": "Error. Please check your input and try again."
+   },
+   "waitlistInvalidEmail": {
+      "message": "Invalid email format"
+   },
+   "waitlistInvalidTelegram": {
+      "message": "Invalid Telegram username"
+   },
+   "waitlistSubmit": {
+      "message": "Join waitlist"
+   },
+   "waitlistSuccess": {
+      "message": "Thanks! You're #$1 on the list."
+   },
+   "waitlistTelegramLabel": {
+      "message": "Telegram @username"
+   },
+   "waitlistTitle": {
+      "message": "Coming soon for RU users"
+   }
+}

@@ -1,0 +1,232 @@
+{
+   "activateKey": {
+      "message": "Activate"
+   },
+   "bulkDownload": {
+      "message": "Download all images"
+   },
+   "bulkDownloading": {
+      "message": "Downloading..."
+   },
+   "bulkHint": {
+      "message": "Download all Gemini images from this chat"
+   },
+   "c2paRemoved": {
+      "message": "Metadata removed on export"
+   },
+   "enterKey": {
+      "message": "Enter license key"
+   },
+   "extDescription": {
+      "message": "Remove the Gemini watermark on download. Converts to WebP/JPEG, auto-renames files. Pixel-perfect, 100% local, under 100ms."
+   },
+   "extName": {
+      "message": "Gemini Watermark Remover - Banana Clean"
+   },
+   "formatHint": {
+      "message": "Estimated size: $$1"
+   },
+   "formatLabel": {
+      "message": "Download format"
+   },
+   "invalidKey": {
+      "message": "Invalid key. Check and try again."
+   },
+   "keyActivated": {
+      "message": "Key activated!"
+   },
+   "manageSubscription": {
+      "message": "Manage subscription"
+   },
+   "manageSubscriptionError": {
+      "message": "Error. Please try again."
+   },
+   "planMonthly": {
+      "message": "$$2.99/mo"
+   },
+   "planYearly": {
+      "message": "$$24.99/yr — save 30%"
+   },
+   "popupDownloadDetail": {
+      "message": "$COUNT$ via Download",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "popupProButton": {
+      "message": "I want PRO"
+   },
+   "popupProButtonDone": {
+      "message": "Interest noted"
+   },
+   "popupProSoonCopy": {
+      "message": "File history, readable names, format picker and batch download."
+   },
+   "popupProSoonTitle": {
+      "message": "PRO COMING SOON"
+   },
+   "popupProStatus": {
+      "message": "This browser has already sent the signal."
+   },
+   "popupStatusActive": {
+      "message": "Active"
+   },
+   "popupStatusInactive": {
+      "message": "Inactive"
+   },
+   "popupToday": {
+      "message": "today"
+   },
+   "popupTotalCleaned": {
+      "message": "cleaned total"
+   },
+   "presetActiveCropping": {
+      "message": "Cropping to $1 - $2"
+   },
+   "presetCustom": {
+      "message": "Custom size"
+   },
+   "presetCustomH": {
+      "message": "Height"
+   },
+   "presetCustomW": {
+      "message": "Width"
+   },
+   "presetFeedPortrait": {
+      "message": "Feed Portrait 4:5 (Instagram)"
+   },
+   "presetHint": {
+      "message": "PRO feature. Crop is off by default."
+   },
+   "presetLinkPreview": {
+      "message": "Link Preview (Facebook Ads)"
+   },
+   "presetOriginal": {
+      "message": "Original (no crop)"
+   },
+   "presetPinterest": {
+      "message": "Pinterest Pin 2:3"
+   },
+   "presetSectionLabel": {
+      "message": "Crop preset"
+   },
+   "presetSquare": {
+      "message": "Square 1:1 (Instagram/FB)"
+   },
+   "presetThumbnail": {
+      "message": "Thumbnail 16:9 (YouTube)"
+   },
+   "presetVertical": {
+      "message": "Vertical 9:16 (Stories/Reels)"
+   },
+   "proActive": {
+      "message": "PRO — Unlimited"
+   },
+   "renewSubscription": {
+      "message": "Renew subscription →"
+   },
+   "renewsOn": {
+      "message": "Renews $DATE$",
+      "placeholders": {
+         "date": {
+            "content": "$1"
+         }
+      }
+   },
+   "reportIssue": {
+      "message": "Report Issue"
+   },
+   "reportThanks": {
+      "message": "Thanks! We're on it"
+   },
+   "reviewToastBody": {
+      "message": "You've cleaned $COUNT$ images! A quick review helps others find this tool.",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "reviewToastLater": {
+      "message": "Later"
+   },
+   "reviewToastRate": {
+      "message": "Leave a review"
+   },
+   "reviewToastTitle": {
+      "message": "Enjoying Banana Clean?"
+   },
+   "subscriptionExpired": {
+      "message": "Subscription expired"
+   },
+   "subscriptionExpiredBody": {
+      "message": "Your subscription has expired. Renew to continue removing watermarks."
+   },
+   "supportChat": {
+      "message": "Support"
+   },
+   "toastTrialBody": {
+      "message": "Unlimited clean downloads, bulk export, format conversion — just $$2.99/mo."
+   },
+   "trialEnded": {
+      "message": "Free trial ended"
+   },
+   "trialRemaining": {
+      "message": "$COUNT$ of 15 free cleans left",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "unlockPaypal": {
+      "message": "Subscribe PRO — $$2.99/mo →"
+   },
+   "unlockPro": {
+      "message": "Unlock Unlimited — $4.99"
+   },
+   "unlockStars": {
+      "message": "Pay via Telegram — 250 Stars"
+   },
+   "unlockSubscription": {
+      "message": "Subscribe PRO — $$2.99/mo →"
+   },
+   "unlockSubscriptionYearly": {
+      "message": "Subscribe PRO — $$24.99/yr →"
+   },
+   "waitlistAlready": {
+      "message": "You're already on the list."
+   },
+   "waitlistClose": {
+      "message": "Cancel"
+   },
+   "waitlistCopy": {
+      "message": "Leave your email or Telegram username and we'll notify you when RU payments are live."
+   },
+   "waitlistEmailLabel": {
+      "message": "Email"
+   },
+   "waitlistError": {
+      "message": "Error. Please check your input and try again."
+   },
+   "waitlistInvalidEmail": {
+      "message": "Invalid email format"
+   },
+   "waitlistInvalidTelegram": {
+      "message": "Invalid Telegram username (4-31 chars, letters/digits/_)"
+   },
+   "waitlistSubmit": {
+      "message": "Join waitlist"
+   },
+   "waitlistSuccess": {
+      "message": "Thanks! You're #$1 on the list."
+   },
+   "waitlistTelegramLabel": {
+      "message": "Telegram @username"
+   },
+   "waitlistTitle": {
+      "message": "Coming soon for RU users"
+   }
+}

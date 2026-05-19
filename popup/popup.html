@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>Banana Clean</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 300px;
+      background: #0f0f1a;
+      font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+      color: #e8e8f0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* ── Header ── */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px 14px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-bottom: 1px solid rgba(255,215,0,0.1);
+    }
+    .header-left { display: flex; align-items: center; gap: 10px; }
+    .header-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, #FFD700, #FFA500);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      box-shadow: 0 2px 12px rgba(255,215,0,0.3);
+    }
+    .header-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFD700;
+      letter-spacing: -0.3px;
+    }
+    .header-sub {
+      font-size: 10px;
+      color: #666;
+      margin-top: 1px;
+    }
+
+    /* ── Toggle Switch ── */
+    .switch { position: relative; width: 42px; height: 22px; cursor: pointer; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; inset: 0;
+      background: #2a2a3e;
+      border-radius: 11px;
+      transition: background 0.25s;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .slider::before {
+      content: '';
+      position: absolute;
+      width: 16px; height: 16px;
+      left: 3px; bottom: 3px;
+      background: #555;
+      border-radius: 50%;
+      transition: transform 0.25s, background 0.25s;
+    }
+    .switch input:checked + .slider { background: rgba(74,222,128,0.2); border-color: rgba(74,222,128,0.4); }
+    .switch input:checked + .slider::before { transform: translateX(20px); background: #4ADE80; }
+
+    /* ── Body ── */
+    .body { padding: 14px 18px; display: flex; flex-direction: column; gap: 14px; }
+
+    /* ── Status Bar ── */
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+    }
+    .status-indicator { display: flex; align-items: center; gap: 7px; }
+    .status-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #4ADE80;
+      box-shadow: 0 0 8px #4ADE80;
+      transition: all 0.3s;
+    }
+    .status-dot.off { background: #444; box-shadow: none; }
+    .status-text { font-size: 12px; font-weight: 600; color: #4ADE80; transition: color 0.3s; }
+    .status-text.off { color: #555; }
+
+    /* ── Stats ── */
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .stat-card {
+      background: rgba(255,215,0,0.04);
+      border: 1px solid rgba(255,215,0,0.1);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+      transition: border-color 0.2s;
+    }
+    .stat-card:hover { border-color: rgba(255,215,0,0.25); }
+    .stat-value {
+      font-size: 26px;
+      font-weight: 700;
+      color: #FFD700;
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+    .stat-label {
+      font-size: 10px;
+      color: #666;
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── Divider ── */
+    .divider {
+      height: 1px;
+      background: rgba(255,255,255,0.05);
+    }
+
+    /* ── Section ── */
+    .section { display: flex; flex-direction: column; gap: 6px; }
+    .section-label {
+      font-size: 10px;
+      font-weight: 600;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* ── Select ── */
+    .select-control {
+      width: 100%;
+      padding: 8px 12px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      color: #e8e8f0;
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      transition: border-color 0.2s;
+    }
+    .select-control:focus { outline: none; border-color: rgba(255,215,0,0.4); }
+    .select-control option { background: #1a1a2e; }
+
+    /* ── Custom Size ── */
+    .custom-row {
+      display: flex; align-items: center; gap: 8px; margin-top: 4px;
+    }
+    .custom-row[hidden] { display: none; }
+    .custom-input {
+      flex: 1; padding: 7px 10px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      color: #e8e8f0;
+      font-size: 12px;
+      text-align: center;
+      font-family: inherit;
+    }
+    .custom-input:focus { outline: none; border-color: rgba(255,215,0,0.4); }
+    .custom-x { color: #444; font-size: 12px; }
+
+    /* ── Preset Active Badge ── */
+    .preset-badge {
+      display: flex; align-items: center; gap: 6px;
+      padding: 6px 10px;
+      background: rgba(255,215,0,0.06);
+      border: 1px solid rgba(255,215,0,0.15);
+      border-radius: 8px;
+      font-size: 11px;
+      color: #FFD700;
+    }
+    .preset-badge[hidden] { display: none; }
+    .preset-badge-icon { font-size: 12px; }
+
+    /* ── Footer ── */
+    .footer {
+      padding: 10px 18px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .c2pa-badge {
+      display: flex; align-items: center; gap: 5px;
+      font-size: 10px; color: #4ADE80;
+    }
+    .c2pa-badge[hidden] { display: none; }
+    .version { font-size: 10px; color: #333; }
+
+    /* ── Animations ── */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    body { animation: fadeIn 0.15s ease; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-left">
+      <div class="header-icon">🍌</div>
+      <div>
+        <div class="header-title">Banana Clean</div>
+        <div class="header-sub">Gemini Watermark Remover</div>
+      </div>
+    </div>
+    <label class="switch" title="Enable / Disable">
+      <input type="checkbox" id="toggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Body -->
+  <div class="body">
+
+    <!-- Status -->
+    <div class="status-bar">
+      <div class="status-indicator">
+        <div class="status-dot" id="statusDot"></div>
+        <span class="status-text" id="statusText">已啟用</span>
+      </div>
+      <div class="c2pa-badge" id="c2paBadge" hidden>
+        <span>✓</span><span>浮水印已移除</span>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-value" id="totalCount">0</div>
+        <div class="stat-label">總計清除</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="todayCount">0</div>
+        <div class="stat-label">今日清除</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Output Format -->
+    <div class="section">
+      <div class="section-label">輸出格式</div>
+      <select id="formatSelect" class="select-control">
+        <option value="png">PNG　　（最高品質）</option>
+        <option value="webp" selected>WebP　（建議）</option>
+        <option value="jpeg">JPEG　（最小體積）</option>
+      </select>
+    </div>
+
+    <!-- Crop Preset -->
+    <div class="section">
+      <div class="section-label">裁切比例</div>
+      <select id="presetSelect" class="select-control">
+        <option value="original">不裁切（原始大小）</option>
+        <option value="square">正方形 1:1　（1080×1080）</option>
+        <option value="feed_portrait">直式 4:5　（1080×1350）</option>
+        <option value="vertical">限動 9:16　（1080×1920）</option>
+        <option value="link_preview">連結預覽　（1200×628）</option>
+        <option value="thumbnail_16x9">橫式 16:9　（1280×720）</option>
+        <option value="pinterest">Pinterest 2:3　（1000×1500）</option>
+        <option value="custom">自訂大小…</option>
+      </select>
+
+      <div class="custom-row" id="customRow" hidden>
+        <input type="number" id="customW" class="custom-input" min="16" max="8192" placeholder="寬 px">
+        <span class="custom-x">✕</span>
+        <input type="number" id="customH" class="custom-input" min="16" max="8192" placeholder="高 px">
+      </div>
+
+      <div class="preset-badge" id="presetBadge" hidden>
+        <span class="preset-badge-icon">✂️</span>
+        <span id="presetBadgeText"></span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <span class="version" id="versionText">v2.6.2</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

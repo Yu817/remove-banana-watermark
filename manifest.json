@@ -1,0 +1,39 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icons/icon128.png",
+         "16": "icons/icon16.png",
+         "32": "icons/icon32.png",
+         "48": "icons/icon48.png"
+      },
+      "default_popup": "popup/popup.html"
+   },
+   "background": {
+      "service_worker": "background/background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content/masks.js", "content/algorithm.js", "content/download-url.js", "content/download-intent.js", "content/remote-config.js", "content/trial.js", "content/preset.js", "content/content.js" ],
+      "matches": [ "https://gemini.google.com/*", "https://aistudio.google.com/*" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   }, {
+      "js": [ "content/bridge.js" ],
+      "matches": [ "https://gemini.google.com/*", "https://aistudio.google.com/*" ],
+      "run_at": "document_start"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "https://gemini.google.com/*", "https://aistudio.google.com/*", "https://lh3.googleusercontent.com/*", "https://lh3.google.com/*", "https://nanobanana-clean.ru/*", "https://banana-clean.app/*" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsYL+A45zSX22RIg60n10Cb7Pp95ECn+dV6aUMzdqNl1x5Kafp/ZseTvFIi+r0pC7UjvQWQynnae4n9NRPC+yVsFj2odvFAexIeqS5q6jiVBz+0N1cByzazgb081RarC3AvkHO6BJd3CVOlhxLvKJ/fMgl0L5J1FIuG98oA+acDDpYrLmJsuPr13OTHCX2Upu8Z6M88HHDWtcgeTewtiJeTSLKJGva63xgwVw98Y7BbM3oaLqkyNmeMwAUVRha3XC4hWkVsIzvK/4ngRK4YSlrG+pbJQZpGEHaR80zg2NntMf+nbAdrb5Numcf2Ai6NtMyPlQsTW59b6IrxbehXTeAQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "storage", "downloads", "alarms" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.6.2"
+}
